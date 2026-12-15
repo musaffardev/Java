@@ -1,3 +1,16 @@
+/* 
+Declaring (Creating) Variables
+To create a variable in Java, you need to:
+
+Choose a type (like int or String)
+Give the variable a name (like x, age, or name)
+Optionally assign it a value using =
+Here's the basic syntax:
+
+Syntax :
+type variableName = value;
+
+*/
 class variable {
     public static void main(String[] args){
      // String variable //   
