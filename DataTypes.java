@@ -15,14 +15,15 @@ class DataTypes{
 
         String name = "BCAS";
 
-            System.out.println(isAvailable);
-            System.out.println(age);
-            System.out.println(total);
-            System.out.println(totaPeoples);
-            System.out.println(salary);
-            System.out.println(managersalary);
-            System.out.println(gender);
-            System.out.println(name);
+            System.out.println("Is Available: " + isAvailable);
+            System.out.println("Age: " + age);
+            System.out.println("Numbers: " + numbers);
+            System.out.println("Total: " + total);
+            System.out.println("Total Peoples: " + totaPeoples);
+            System.out.println("Salary: " + salary);
+            System.out.println("Manager Salary: " + managersalary);
+            System.out.println("Gender: " + gender);
+            System.out.println("Name: " + name);
 
     }
 }
