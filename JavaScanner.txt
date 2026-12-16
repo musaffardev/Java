@@ -1,0 +1,563 @@
+# JAVA SCANNER – COMPLETE NOTES
+## Java Programming | Beginner to Intermediate Level
+
+==================================================
+1. INTRODUCTION TO SCANNER
+==================================================
+
+Scanner is a predefined class in Java used to receive input from the user through the keyboard.
+
+It allows users to enter different types of data, such as:
+- String
+- Integer
+- Float
+- Double
+- Character
+- Boolean
+- Long
+
+Example:
+When a program asks the user to enter their name, age, or salary, Scanner is used to receive that information.
+
+==================================================
+2. IMPORT SCANNER CLASS
+==================================================
+
+Before using Scanner, we must import the Scanner class.
+
+Syntax:
+
+import java.util.Scanner;
+
+Explanation:
+
+import       - Used to access a class from another package.
+java.util    - Java utility package.
+Scanner      - Class used to receive user input.
+
+==================================================
+3. CREATE SCANNER OBJECT
+==================================================
+
+Syntax:
+
+Scanner scanner = new Scanner(System.in);
+
+Explanation:
+
+Scanner  - Scanner class name.
+scanner  - Object name.
+new      - Creates a new object.
+System.in - Receives keyboard input.
+
+Example:
+
+import java.util.Scanner;
+
+class Input {
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Scanner is ready!");
+
+        scanner.close();
+    }
+}
+
+==================================================
+4. SCANNER INPUT METHODS
+==================================================
+
+Scanner provides several methods to receive different data types.
+
+1. next()
+2. nextLine()
+3. nextInt()
+4. nextDouble()
+5. nextFloat()
+6. nextLong()
+7. nextShort()
+8. nextByte()
+9. nextBoolean()
+
+==================================================
+5. STRING INPUT - next()
+==================================================
+
+The next() method is used to read a single word from the user.
+
+Syntax:
+
+String name = scanner.next();
+
+Example:
+
+System.out.print("Enter your name: ");
+String name = scanner.next();
+
+System.out.println("Name: " + name);
+
+Input:
+Musaffar
+
+Output:
+Name: Musaffar
+
+IMPORTANT:
+next() reads only one word. It stops when it encounters whitespace.
+
+==================================================
+6. STRING INPUT - nextLine()
+==================================================
+
+The nextLine() method is used to read a complete line, including spaces.
+
+Syntax:
+
+String name = scanner.nextLine();
+
+Example:
+
+System.out.print("Enter your full name: ");
+String name = scanner.nextLine();
+
+System.out.println("Full Name: " + name);
+
+Input:
+Musaffar Ahmed
+
+Output:
+Full Name: Musaffar Ahmed
+
+DIFFERENCE BETWEEN next() AND nextLine():
+
+next():
+- Reads one word.
+- Stops at whitespace.
+- Cannot read a complete sentence.
+
+nextLine():
+- Reads a complete line.
+- Supports spaces.
+- Can read a complete sentence.
+
+==================================================
+7. INTEGER INPUT - nextInt()
+==================================================
+
+The nextInt() method is used to receive whole numbers.
+
+Data type: int
+
+Syntax:
+
+int age = scanner.nextInt();
+
+Example:
+
+System.out.print("Enter your age: ");
+int age = scanner.nextInt();
+
+System.out.println("Age: " + age);
+
+Input:
+20
+
+Output:
+Age: 20
+
+==================================================
+8. DOUBLE INPUT - nextDouble()
+==================================================
+
+The nextDouble() method is used to receive decimal numbers using double precision.
+
+Data type: double
+
+Syntax:
+
+double salary = scanner.nextDouble();
+
+Example:
+
+System.out.print("Enter your salary: ");
+double salary = scanner.nextDouble();
+
+System.out.println("Salary: " + salary);
+
+Input:
+25000.50
+
+Output:
+Salary: 25000.5
+
+==================================================
+9. FLOAT INPUT - nextFloat()
+==================================================
+
+The nextFloat() method is used to receive decimal numbers using the float data type.
+
+Data type: float
+
+Syntax:
+
+float height = scanner.nextFloat();
+
+Example:
+
+System.out.print("Enter your height: ");
+float height = scanner.nextFloat();
+
+System.out.println("Height: " + height);
+
+NOTE:
+When assigning a decimal literal directly to a float variable, use the letter f.
+
+Example:
+
+float height = 5.8f;
+
+==================================================
+10. CHARACTER INPUT - charAt(0)
+==================================================
+
+Java Scanner does not provide a nextChar() method.
+
+We use next() together with charAt(0) to receive a character.
+
+Syntax:
+
+char gender = scanner.next().charAt(0);
+
+Explanation:
+
+next()     - Reads a String.
+charAt(0)  - Returns the first character.
+0          - Represents the first character's index.
+
+Example:
+
+System.out.print("Enter your gender (M/F): ");
+char gender = scanner.next().charAt(0);
+
+System.out.println("Gender: " + gender);
+
+Input:
+M
+
+Output:
+Gender: M
+
+==================================================
+11. LONG INPUT - nextLong()
+==================================================
+
+The nextLong() method is used to receive large whole numbers.
+
+Data type: long
+
+Syntax:
+
+long number = scanner.nextLong();
+
+Example:
+
+System.out.print("Enter a number: ");
+long number = scanner.nextLong();
+
+System.out.println("Number: " + number);
+
+NOTE:
+Phone numbers are generally better stored as String because they can contain leading zeros or country codes.
+
+==================================================
+12. BOOLEAN INPUT - nextBoolean()
+==================================================
+
+The nextBoolean() method is used to receive true or false values.
+
+Data type: boolean
+
+Syntax:
+
+boolean result = scanner.nextBoolean();
+
+Example:
+
+System.out.print("Are you a student? ");
+boolean student = scanner.nextBoolean();
+
+System.out.println("Student: " + student);
+
+Input:
+true
+
+Output:
+Student: true
+
+==================================================
+13. SHORT INPUT - nextShort()
+==================================================
+
+The nextShort() method receives a short integer value.
+
+Data type: short
+
+Example:
+
+System.out.print("Enter a number: ");
+short number = scanner.nextShort();
+
+System.out.println("Number: " + number);
+
+==================================================
+14. BYTE INPUT - nextByte()
+==================================================
+
+The nextByte() method receives a byte integer value.
+
+Data type: byte
+
+Example:
+
+System.out.print("Enter a number: ");
+byte number = scanner.nextByte();
+
+System.out.println("Number: " + number);
+
+==================================================
+15. IMPORTANT SCANNER NEWLINE PROBLEM
+==================================================
+
+One common problem occurs when using nextInt() followed by nextLine().
+
+Incorrect Example:
+
+System.out.print("Enter age: ");
+int age = scanner.nextInt();
+
+System.out.print("Enter name: ");
+String name = scanner.nextLine();
+
+PROBLEM:
+
+The nextLine() may execute immediately without waiting for the user to enter their name.
+
+REASON:
+
+nextInt() reads the integer but leaves the newline character in the input buffer.
+
+SOLUTION:
+
+Use an additional nextLine() to consume the leftover newline.
+
+Correct Example:
+
+System.out.print("Enter age: ");
+int age = scanner.nextInt();
+
+scanner.nextLine();
+
+System.out.print("Enter name: ");
+String name = scanner.nextLine();
+
+System.out.println("Age: " + age);
+System.out.println("Name: " + name);
+
+==================================================
+16. SCANNER VALIDATION METHODS
+==================================================
+
+Scanner provides validation methods to check the type of input before reading it.
+
+1. hasNext()
+   Checks whether another token exists.
+
+2. hasNextInt()
+   Checks whether the next input is an integer.
+
+3. hasNextDouble()
+   Checks whether the next input is a double.
+
+4. hasNextFloat()
+   Checks whether the next input is a float.
+
+5. hasNextLong()
+   Checks whether the next input is a long.
+
+6. hasNextBoolean()
+   Checks whether the next input is a boolean.
+
+Example:
+
+System.out.print("Enter your age: ");
+
+if (scanner.hasNextInt()) {
+
+    int age = scanner.nextInt();
+
+    System.out.println("Age: " + age);
+
+} else {
+
+    System.out.println("Invalid input!");
+}
+
+==================================================
+17. SCANNER OUTPUT METHODS
+==================================================
+
+Java provides three common output methods.
+
+1. System.out.print()
+   Displays output without moving to a new line.
+
+2. System.out.println()
+   Displays output and moves to a new line.
+
+3. System.out.printf()
+   Displays formatted output.
+
+Example:
+
+System.out.print("Hello ");
+System.out.print("Java");
+
+System.out.println();
+
+System.out.println("Welcome!");
+
+System.out.printf("Age: %d", 20);
+
+Output:
+
+Hello Java
+Welcome!
+Age: 20
+
+==================================================
+18. CLOSING SCANNER
+==================================================
+
+After completing input operations, Scanner should be closed.
+
+Syntax:
+
+scanner.close();
+
+Purpose:
+- Releases Scanner resources.
+- Prevents resource leaks.
+- Indicates that input operations are finished.
+
+IMPORTANT:
+Closing a Scanner connected to System.in also closes System.in. Avoid closing it if other parts of your program still need keyboard input.
+
+==================================================
+19. COMPLETE SCANNER PROGRAM
+==================================================
+
+import java.util.Scanner;
+
+class Input {
+
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        String name = scanner.nextLine();
+
+        System.out.print("Enter your gender (M/F): ");
+        char gender = scanner.next().charAt(0);
+
+        System.out.print("Enter your age: ");
+        int age = scanner.nextInt();
+
+        System.out.print("Enter your salary: ");
+        double salary = scanner.nextDouble();
+
+        System.out.println("\n--- Personal Details ---");
+
+        System.out.println("Name: " + name);
+        System.out.println("Gender: " + gender);
+        System.out.println("Age: " + age);
+        System.out.println("Salary: " + salary);
+
+        scanner.close();
+    }
+}
+
+==================================================
+20. COMMON SCANNER ERRORS
+==================================================
+
+ERROR 1:
+Cannot find symbol: Scanner
+
+SOLUTION:
+Import Scanner.
+
+import java.util.Scanner;
+
+ERROR 2:
+InputMismatchException
+
+REASON:
+The user entered an incorrect data type.
+
+Example:
+Entering text instead of an integer.
+
+SOLUTION:
+Use hasNextInt() or appropriate validation methods.
+
+ERROR 3:
+nextLine() skips user input.
+
+REASON:
+A leftover newline character from a previous input method.
+
+SOLUTION:
+Add scanner.nextLine() after nextInt(), nextDouble(), or other token-based input methods when switching to nextLine().
+
+ERROR 4:
+Cannot find symbol: nextChar()
+
+REASON:
+Scanner does not provide nextChar().
+
+SOLUTION:
+
+char letter = scanner.next().charAt(0);
+
+==================================================
+21. DIFFERENCE BETWEEN SCANNER METHODS
+==================================================
+
+Method          Data Type       Purpose
+
+next()          String          Reads one word.
+nextLine()      String          Reads a complete line.
+nextInt()       int             Reads an integer.
+nextDouble()    double          Reads a decimal number.
+nextFloat()     float           Reads a float value.
+nextLong()      long            Reads a long integer.
+nextShort()     short           Reads a short integer.
+nextByte()      byte            Reads a byte integer.
+nextBoolean()   boolean         Reads true or false.
+
+==================================================
+22. PRACTICE PROGRAMS
+==================================================
+
+EXERCISE 1: PERSONAL INFORMATION
+
+Requirements:
+- Get the user's name.
+- Get the user's age.
+- Get the user's gender.
+- Display all information.
+
+EXER
