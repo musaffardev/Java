@@ -1,0 +1,425 @@
+JAVA PROGRAMMING – DATA TYPES
+========================================
+
+1. INTRODUCTION TO DATA TYPES
+-----------------------------
+A data type specifies what kind of value a variable can store in Java.
+
+Examples:
+int age = 20;
+String name = "Musaffar";
+double salary = 25000.50;
+char gender = 'M';
+
+Java is a strongly typed programming language. Every variable must have a declared type.
+
+2. CLASSIFICATION OF JAVA DATA TYPES
+------------------------------------
+Java data types are divided into two main categories:
+
+A. Primitive Data Types
+B. Non-Primitive Data Types (Reference Types)
+
+3. PRIMITIVE DATA TYPES
+-----------------------
+Java has 8 primitive data types.
+
+1. byte
+2. short
+3. int
+4. long
+5. float
+6. double
+7. char
+8. boolean
+
+4. INTEGER DATA TYPES
+---------------------
+
+A. BYTE
+-------
+Used to store small whole numbers.
+
+Size: 8 bits
+Range: -128 to 127
+
+Example:
+byte age = 20;
+System.out.println(age);
+
+B. SHORT
+--------
+Used to store whole numbers larger than byte can hold.
+
+Size: 16 bits
+Range: -32,768 to 32,767
+
+Example:
+short year = 2026;
+System.out.println(year);
+
+C. INT
+------
+Used to store whole numbers. It is commonly used for integers.
+
+Size: 32 bits
+Range: -2,147,483,648 to 2,147,483,647
+
+Example:
+int age = 20;
+System.out.println(age);
+
+D. LONG
+-------
+Used to store very large whole numbers.
+
+Size: 64 bits
+Range: -2^63 to (2^63 - 1)
+
+Example:
+long population = 8000000000L;
+System.out.println(population);
+
+Note:
+Use L at the end of a long literal when necessary.
+
+5. DECIMAL DATA TYPES
+---------------------
+
+A. FLOAT
+--------
+Used to store decimal numbers with single precision.
+
+Size: 32 bits
+Precision: Approximately 6-7 decimal digits.
+
+Example:
+float height = 5.8f;
+System.out.println(height);
+
+Note:
+Use f or F at the end of a float literal.
+
+B. DOUBLE
+---------
+Used to store decimal numbers with double precision.
+
+Size: 64 bits
+Precision: Approximately 15-16 decimal digits.
+
+Example:
+double salary = 25000.50;
+System.out.println(salary);
+
+Note:
+Double is generally preferred over float for ordinary decimal calculations.
+
+6. CHARACTER DATA TYPE
+----------------------
+
+CHAR
+----
+Used to store a single character.
+
+Size: 16 bits
+Range: 0 to 65,535 (UTF-16 code units).
+
+Example:
+char gender = 'M';
+char grade = 'A';
+char letter = 'J';
+
+System.out.println(gender);
+System.out.println(grade);
+System.out.println(letter);
+
+Important:
+- Use single quotes for char.
+- A char stores one UTF-16 code unit, not necessarily one complete Unicode character.
+
+7. BOOLEAN DATA TYPE
+--------------------
+Used to store logical values.
+
+Possible values:
+true
+false
+
+Example:
+boolean isStudent = true;
+boolean isPassed = false;
+
+System.out.println(isStudent);
+System.out.println(isPassed);
+
+Note:
+Boolean does not have a specified numeric size in the Java language specification.
+
+8. NON-PRIMITIVE DATA TYPES
+---------------------------
+Non-primitive types are also called reference types.
+
+Examples:
+1. String
+2. Array
+3. Class
+4. Object
+5. Interface
+6. Enum
+
+A. STRING
+---------
+Used to store text or a sequence of characters.
+
+Example:
+String name = "Musaffar";
+String city = "Ratnapura";
+
+System.out.println(name);
+System.out.println(city);
+
+Important:
+- String is not a primitive data type.
+- Use double quotes for String values.
+- String is a class in Java.
+
+B. ARRAY
+--------
+Used to store multiple values of the same declared element type.
+
+Example:
+int[] numbers = {10, 20, 30, 40};
+
+System.out.println(numbers[0]);
+System.out.println(numbers[1]);
+
+Array indexing starts from 0.
+
+C. CLASS
+--------
+A class is a blueprint used to create objects.
+
+Example:
+class Student {
+    String name = "Musaffar";
+    int age = 20;
+}
+
+D. OBJECT
+---------
+An object is an instance of a class.
+
+Example:
+Student student = new Student();
+
+System.out.println(student.name);
+System.out.println(student.age);
+
+9. PRIMITIVE VS NON-PRIMITIVE
+-----------------------------
+Primitive:
+- Stores a value directly.
+- Has 8 built-in primitive types.
+- Cannot call methods on primitive values directly.
+- Examples: int, double, char, boolean.
+
+Non-Primitive:
+- Reference type.
+- Can represent objects, arrays, and text.
+- Can have methods and fields depending on the type.
+- Examples: String, arrays, classes.
+
+10. DATA TYPE SUMMARY
+---------------------
+byte     - 8 bits  - Small whole numbers
+short    - 16 bits - Short whole numbers
+int      - 32 bits - Whole numbers
+long     - 64 bits - Large whole numbers
+float    - 32 bits - Decimal numbers
+double   - 64 bits - More precise decimal numbers
+char     - 16 bits - UTF-16 code unit
+boolean  - true/false - Logical values
+
+Note:
+The sizes above are the language-defined storage widths for the numeric and char primitive types. Boolean has no specified storage width.
+
+11. VARIABLE DECLARATION
+------------------------
+Syntax:
+dataType variableName = value;
+
+Examples:
+int age = 20;
+double salary = 25000.50;
+char grade = 'A';
+boolean isPassed = true;
+String name = "Musaffar";
+
+Explanation:
+int       - Data type
+age       - Variable name
+20        - Value
+
+12. TYPE CONVERSION
+-------------------
+
+A. WIDENING TYPE CASTING
+------------------------
+Converting a smaller compatible type into a larger compatible type.
+
+Example:
+int number = 100;
+double result = number;
+
+System.out.println(result);
+
+This conversion is generally automatic.
+
+B. NARROWING TYPE CASTING
+-------------------------
+Converting a larger numeric type into a smaller numeric type.
+
+Example:
+double number = 100.75;
+int result = (int) number;
+
+System.out.println(result);
+
+Output:
+100
+
+Note:
+Narrowing can lose information, including decimal portions.
+
+13. TYPE CASTING EXAMPLES
+-------------------------
+int a = 10;
+double b = a;
+
+double x = 20.75;
+int y = (int) x;
+
+14. DEFAULT VALUES
+------------------
+Default values apply to fields and array elements, not ordinary local variables.
+
+byte     = 0
+short    = 0
+int      = 0
+long     = 0L
+float    = 0.0f
+double   = 0.0d
+char     = '\u0000'
+boolean  = false
+Reference types = null
+
+15. COMPLETE DATA TYPE PROGRAM
+-------------------------------
+class DataTypes {
+    public static void main(String[] args) {
+
+        byte number = 100;
+        short year = 2026;
+        int age = 20;
+        long population = 8000000000L;
+
+        float height = 5.8f;
+        double salary = 25000.50;
+
+        char gender = 'M';
+        boolean isStudent = true;
+
+        String name = "Musaffar";
+
+        System.out.println("BYTE: " + number);
+        System.out.println("SHORT: " + year);
+        System.out.println("INT: " + age);
+        System.out.println("LONG: " + population);
+
+        System.out.println("FLOAT: " + height);
+        System.out.println("DOUBLE: " + salary);
+
+        System.out.println("CHAR: " + gender);
+        System.out.println("BOOLEAN: " + isStudent);
+
+        System.out.println("STRING: " + name);
+    }
+}
+
+16. COMMON MISTAKES
+-------------------
+1. Using double quotes for char.
+   Incorrect: char grade = "A";
+   Correct: char grade = 'A';
+
+2. Forgetting f in float literals.
+   Incorrect: float height = 5.8;
+   Correct: float height = 5.8f;
+
+3. Forgetting L for large long literals when needed.
+   Example: long number = 8000000000L;
+
+4. Assigning a decimal directly to an int.
+   Incorrect: int number = 10.5;
+   Correct: double number = 10.5;
+
+5. Using String as a primitive data type.
+   String is a reference type.
+
+17. PRACTICE EXERCISES
+----------------------
+Exercise 1:
+Declare all 8 primitive data types and print their values.
+
+Exercise 2:
+Create variables for:
+- Student name
+- Student age
+- Student grade
+- Student height
+- Student marks
+- Student pass status
+
+Print all details.
+
+Exercise 3:
+Create two integer variables and perform addition, subtraction, multiplication, division, and modulus.
+
+Exercise 4:
+Convert an int into a double.
+
+Exercise 5:
+Convert a double into an int using explicit casting.
+
+18. QUICK REVISION
+------------------
+Primitive Types:
+byte, short, int, long, float, double, char, boolean.
+
+Reference Types:
+String, arrays, classes, interfaces, enums.
+
+Whole Numbers:
+byte, short, int, long.
+
+Decimal Numbers:
+float, double.
+
+Single Character:
+char.
+
+Logical Values:
+boolean.
+
+Text:
+String.
+
+Widening:
+Automatic compatible numeric conversion.
+
+Narrowing:
+Explicit casting may be required.
+
+========================================
+END OF JAVA DATA TYPES NOTES
+========================================
